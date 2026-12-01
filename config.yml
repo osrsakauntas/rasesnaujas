@@ -1,0 +1,109 @@
+database:
+  file: races.db
+
+messages:
+  prefix: '&5✦ &dRasės &8» &7'
+  race-not-found: '&7Tokios rasės nėra.'
+  already-in-race: '&7Žaidėjas jau priklauso rasei &f%race%&7.'
+  assigned: '&7Žaidėjui &f%player% &7paskirta rasė &f%race%&7.'
+  joined: '&7Tau paskirta rasė &f%race%&7.'
+  left: '&7Žaidėjui nuimta rasė.'
+  not-in-race: '&7Žaidėjas neturi priskirtos rasės.'
+  no-permission: '&7Neturi teisės naudoti šios komandos.'
+  border-changed: '&7Rasės &f%race% &7borderio dydis pakeistas į &f%size%&7.'
+  race-created: '&7Sukurta nauja rasės zona &f%race% &7(dydis: &f%size%&7).'
+  outside-border: '&7Už rasės teritorijos ribų šio bloko statyti negalima.'
+  left-border-title: '&cIŠĖJAI IŠ TERITORIJOS'
+  left-border-subtitle: '&ePalikai teritoriją: &f%race%&e. Už ribų galima statyti tik žemę ir akmenį.'
+  entered-border-title: '&aĮĖJAI Į TERITORIJĄ'
+  entered-border-subtitle: '&fĮėjai į teritoriją: &e%race%&f.'
+  reloaded: '&7Rasių konfigūracija perkrauta.'
+  race-deleted: '&7Rasė &f%race% &7ištrinta.'
+  reputation-gained: '&7Rasė &f%race% &7gavo &f+%amount% &7reputacijos. Iš viso: &f%reputation%&7.'
+  phase-unlocked: '&7Rasė &f%race% &7atrakino fazę &f%phase%&7!'
+  wrong-race-cauldron: '&7Šis rasės aukuras priklauso rasei &f%race%&7.'
+  cauldron-protected: '&7Šios rasės aukuro išgriauti negalima.'
+  cauldron-help: '&7Aukojimui laikyk reikiamą item rankoje ir dešiniuoju pelės mygtuku spausk aukurą arba numesk itemą šalia aukuro.'
+  invalid-offering: '&7Šis item nėra paskirtas kaip auka.'
+  not-enough-offering: '&7Reikia &f%amount%x %item%&7.'
+  offering-progress: '&7Priimta &f%item%&7: &f%deposited%&8/&f%amount%&7.'
+  offering-already-complete: '&7Šis reikalavimas jau įvykdytas: &f%item%&7.'
+  offerings-complete: '&7Visi rasės aukuro itemai surinkti! Rasė gavo &f+%reputation% &7reputacijos.'
+  offering-requirements-updated: '&7Rasės &f%race% &7aukuro aukoms reikia surinkti: %items%&7.'
+  upgrade-locked: '&7Šioje fazėje upgrade dar nepasiekiamas: &f%phase%&7.'
+  upgrade-invalid: '&7Laikomas item nėra tinkamas upgrade.'
+  item-upgraded: '&7Item atnaujintas pagal rasės &f%phase% &7fazę.'
+  item-locked: '&7Šis item (&f%item%&7) atrakinamas tik pasiekus &f%phase%&7 rasės lygį.'
+
+progression:
+  phases:
+    STONE:
+      reputation: 0
+    COPPER:
+      reputation: 10000
+    IRON:
+      reputation: 30000
+    DIAMOND:
+      reputation: 75000
+    NETHERITE:
+      reputation: 150000
+  upgrades:
+    STONE:
+      material: STONE
+    COPPER:
+      material: IRON
+    IRON:
+      material: DIAMOND
+    DIAMOND:
+      material: NETHERITE
+    NETHERITE:
+      material: NETHERITE
+
+races:
+  skyborn:
+    display-name: '&bSkyborn'
+    prefix-color: '&b'
+    world: world
+    shape: square
+    center:
+      x: 0
+      z: 0
+    border-size: 64
+    spawn:
+      x: 0.5
+      y: 100
+      z: 0.5
+      yaw: 0
+      pitch: 0
+
+  ironclad:
+    display-name: '&7Ironclad'
+    prefix-color: '&7'
+    world: world
+    shape: square
+    center:
+      x: 1000
+      z: 0
+    border-size: 64
+    spawn:
+      x: 1000.5
+      y: 100
+      z: 0.5
+      yaw: 90
+      pitch: 0
+
+  shadowveil:
+    display-name: '&5Shadowveil'
+    prefix-color: '&5'
+    world: world
+    shape: circle
+    center:
+      x: -1000
+      z: 0
+    border-size: 64
+    spawn:
+      x: -999.5
+      y: 100
+      z: 0.5
+      yaw: -90
+      pitch: 0
